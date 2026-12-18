@@ -195,3 +195,19 @@ footer p {
 .service-card p {
     margin: 8px 0;
 }
+
+/* Place Order Button */
+
+.order-btn {
+    background: #27866a;
+    color: white;
+    border: none;
+    padding: 15px 35px;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.order-btn:hover {
+    background: #123d32;
+}
