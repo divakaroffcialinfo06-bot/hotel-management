@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Menu - Smart Hotel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <h2>Smart Hotel</h2>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="cart.html">My Cart</a>
+        </nav>
+    </header>
+
+    <section class="services">
+
+        <h2>Food Menu</h2>
+        <p>Table Number: <span id="tableNumber">05</span></p>
+
+        <div class="service-grid">
+
+            <div class="service-card">
+                <span>🍛</span>
+                <h3>Chicken Biryani</h3>
+                <p>₹180</p>
+                <p style="color: green;">Available</p>
+                <button onclick="addToCart('Chicken Biryani', 180)">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="service-card">
+                <span>🥞</span>
+                <h3>Masala Dosa</h3>
+                <p>₹70</p>
+                <p style="color: green;">Available</p>
+                <button onclick="addToCart('Masala Dosa', 70)">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="service-card">
+                <span>🍚</span>
+                <h3>Fried Rice</h3>
+                <p>₹120</p>
+                <p style="color: green;">Available</p>
+                <button onclick="addToCart('Fried Rice', 120)">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="service-card">
+                <span>🍜</span>
+                <h3>Noodles</h3>
+                <p>₹110</p>
+                <p style="color: green;">Available</p>
+                <button onclick="addToCart('Noodles', 110)">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="service-card">
+                <span>🍗</span>
+                <h3>Chicken 65</h3>
+                <p>₹150</p>
+                <p style="color: red;">Out of Stock</p>
+                <button disabled>Unavailable</button>
+            </div>
+
+            <div class="service-card">
+                <span>🥤</span>
+                <h3>Fresh Juice</h3>
+                <p>₹60</p>
+                <p style="color: green;">Available</p>
+                <button onclick="addToCart('Fresh Juice', 60)">
+                    Add to Cart
+                </button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <p>Smart Hotel Management System</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
