@@ -168,3 +168,30 @@ footer p {
         padding: 35px 20px;
     }
 }
+
+/* Food Ordering Buttons */
+
+.service-card button {
+    background: #27866a;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.service-card button:hover {
+    background: #123d32;
+}
+
+.service-card button:disabled {
+    background: #cccccc;
+    cursor: not-allowed;
+}
+
+.service-card p {
+    margin: 8px 0;
+}
