@@ -211,3 +211,39 @@ footer p {
 .order-btn:hover {
     background: #123d32;
 }
+
+/* Seat Availability Design */
+
+.seat-summary {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 25px;
+}
+
+.table-card {
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    line-height: 2;
+}
+
+.table-card span {
+    font-size: 40px;
+}
+
+.available {
+    background: #dcfce7;
+    color: #166534;
+    border: 2px solid #22c55e;
+}
+
+.occupied {
+    background: #fee2e2;
+    color: #991b1b;
+    border: 2px solid #ef4444;
+}
