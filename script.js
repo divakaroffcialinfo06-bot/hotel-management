@@ -134,3 +134,39 @@ function placeOrder() {
 
 
 document.addEventListener("DOMContentLoaded", displayCart);
+
+// Seat Availability System
+
+function displayTables() {
+
+    const tableList = document.getElementById("tableList");
+
+    if (!tableList) return;
+
+    const occupiedTables = [2, 5, 7, 9, 11];
+
+    for (let i = 1; i <= 12; i++) {
+
+        const occupied = occupiedTables.includes(i);
+
+        tableList.innerHTML += `
+            <div class="table-card ${occupied ? 'occupied' : 'available'}">
+
+                <span>🪑</span>
+
+                <h3>Table ${i}</h3>
+
+                <p>Total Seats: 4</p>
+
+                <p>Available Seats: ${occupied ? 0 : 4}</p>
+
+                <strong>
+                    ${occupied ? 'Occupied' : 'Available'}
+                </strong>
+
+            </div>
+        `;
+    }
+}
+
+document.addEventListener("DOMContentLoaded", displayTables);
